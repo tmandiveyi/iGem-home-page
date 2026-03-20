@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Living Pentacones — AshesiGhana iGEM 2025</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav class="nav" id="nav">
+    <div class="nav__logo">
+      <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <polygon points="16,2 30,10 30,22 16,30 2,22 2,10" fill="none" stroke="var(--teal)" stroke-width="2"/>
+        <polygon points="16,8 24,13 24,20 16,25 8,20 8,13" fill="var(--teal)" opacity="0.3"/>
+        <circle cx="16" cy="16" r="3" fill="var(--teal)"/>
+      </svg>
+      <span>Pentacones</span>
+    </div>
+    <button class="nav__toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav__links" id="navLinks">
+      <li><a href="#hero">Home</a></li>
+      <li class="has-dropdown">
+        <a href="#">Team</a>
+        <ul class="dropdown">
+          <li><a href="#">Members</a></li>
+          <li><a href="#">iGEM Experience</a></li>
+          <li><a href="#">Attributions</a></li>
+          <li><a href="#">Notebook</a></li>
+        </ul>
+      </li>
+      <li class="has-dropdown">
+        <a href="#">Project</a>
+        <ul class="dropdown">
+          <li><a href="#">Description</a></li>
+          <li><a href="#">Contribution</a></li>
+          <li><a href="#">Engineering Cycle</a></li>
+        </ul>
+      </li>
+      <li class="has-dropdown">
+        <a href="#">Wet Lab</a>
+        <ul class="dropdown">
+          <li><a href="#">Experiments</a></li>
+          <li><a href="#">Measurement & Results</a></li>
+          <li><a href="#">Parts</a></li>
+        </ul>
+      </li>
+      <li class="has-dropdown">
+        <a href="#">Dry Lab</a>
+        <ul class="dropdown">
+          <li><a href="#">Software & Modeling</a></li>
+          <li><a href="#">Hardware</a></li>
+          <li><a href="#">Safety</a></li>
+        </ul>
+      </li>
+      <li><a href="#">Gallery</a></li>
+      <li class="has-dropdown">
+        <a href="#">Engagement</a>
+        <ul class="dropdown">
+          <li><a href="#">Entrepreneurship</a></li>
+          <li><a href="#">Human Practices</a></li>
+          <li><a href="#">Education</a></li>
+        </ul>
+      </li>
+      <li><a href="#">Awards</a></li>
+    </ul>
+  </nav>
+
+  <section class="hero" id="hero">
+    <div class="hero__bg">
+      <div class="hero__wave hero__wave--1"></div>
+      <div class="hero__wave hero__wave--2"></div>
+      <div class="hero__wave hero__wave--3"></div>
+      <div class="hero__particles" id="particles"></div>
+    </div>
+    <div class="hero__content">
+      <p class="hero__label fade-up">AshesiGhana · iGEM 2025</p>
+      <h1 class="hero__title fade-up">The Living<br/><em>Pentacones</em></h1>
+      <div class="hero__divider fade-up">
+        <svg viewBox="0 0 200 12" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+          <path d="M0,6 Q50,0 100,6 T200,6" stroke="var(--teal)" stroke-width="2" fill="none"/>
+        </svg>
+      </div>
+      <h2 class="hero__sub fade-up">What is at Stake?</h2>
+      <p class="hero__text fade-up">Ghana is losing its coastline at an alarming rate. On average, about <strong>2 meters of land disappear each year</strong>, and in places like Fuvemeh, erosion reaches <strong>17 meters annually</strong>. This destroys homes, farmland, and infrastructure, putting entire communities at risk and threatening both the environment and national economy.</p>
+      <a href="#solution" class="hero__cta fade-up">
+        Discover Our Solution
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 3v14M3 10l7 7 7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </a>
+    </div>
+    <div class="hero__scroll-indicator">
+      <span></span>
+    </div>
+  </section>
+
+  <section class="stats reveal">
+    <div class="container">
+      <div class="stats__grid">
+        <div class="stat-card reveal-child">
+          <span class="stat-card__number">2m</span>
+          <span class="stat-card__label">average annual coastline loss</span>
+        </div>
+        <div class="stat-card reveal-child">
+          <span class="stat-card__number">17m</span>
+          <span class="stat-card__label">annual erosion in Fuvemeh</span>
+        </div>
+        <div class="stat-card reveal-child">
+          <span class="stat-card__number">0%</span>
+          <span class="stat-card__label">CO₂ in our biocement process</span>
+        </div>
+        <div class="stat-card reveal-child">
+          <span class="stat-card__number">∞</span>
+          <span class="stat-card__label">self-healing cycles</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="solution" id="solution">
+    <div class="container">
+      <div class="solution__layout">
+        <div class="solution__visual reveal">
+          <div class="pentacone-diagram">
+            <svg viewBox="0 0 360 360" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="var(--teal)" stop-opacity="0.4"/>
+                  <stop offset="100%" stop-color="var(--navy-deep)" stop-opacity="0"/>
+                </radialGradient>
+                <filter id="blur">
+                  <feGaussianBlur stdDeviation="8"/>
+                </filter>
+              </defs>
+              <circle cx="180" cy="180" r="140" fill="url(#glow)" filter="url(#blur)"/>
+              <polygon points="180,60 270,115 270,225 180,280 90,225 90,115" fill="none" stroke="var(--teal)" stroke-width="1.5" opacity="0.4"/>
+              <polygon points="180,80 255,127 255,213 180,260 105,213 105,127" fill="none" stroke="var(--teal)" stroke-width="1" opacity="0.3"/>
+              <polygon points="180,100 240,138 240,202 180,240 120,202 120,138" fill="var(--navy-mid)" stroke="var(--teal)" stroke-width="2"/>
+              <polygon points="180,118 225,145 225,194 180,222 135,194 135,145" fill="var(--teal)" opacity="0.15"/>
+              <line x1="180" y1="100" x2="180" y2="240" stroke="var(--teal)" stroke-width="0.5" opacity="0.5"/>
+              <line x1="120" y1="138" x2="240" y2="202" stroke="var(--teal)" stroke-width="0.5" opacity="0.5"/>
+              <line x1="240" y1="138" x2="120" y2="202" stroke="var(--teal)" stroke-width="0.5" opacity="0.5"/>
+              <circle cx="180" cy="170" r="18" fill="var(--teal)" opacity="0.9"/>
+              <text x="180" y="175" text-anchor="middle" fill="white" font-size="11" font-family="DM Sans">V.nat</text>
+              <circle cx="140" cy="148" r="10" fill="var(--earth)" opacity="0.8"/>
+              <text x="140" y="152" text-anchor="middle" fill="white" font-size="8" font-family="DM Sans">Sand</text>
+              <circle cx="220" cy="148" r="10" fill="var(--earth-light)" opacity="0.8"/>
+              <text x="220" y="152" text-anchor="middle" fill="white" font-size="7" font-family="DM Sans">NaHCO₃</text>
+              <circle cx="140" cy="198" r="10" fill="var(--teal-dark)" opacity="0.8"/>
+              <text x="140" y="202" text-anchor="middle" fill="white" font-size="7" font-family="DM Sans">CaCl₂</text>
+              <circle cx="220" cy="198" r="10" fill="var(--teal)" opacity="0.6"/>
+              <text x="220" y="202" text-anchor="middle" fill="white" font-size="7" font-family="DM Sans">CaCO₃</text>
+              <path d="M155,170 Q148,160 150,148" stroke="var(--teal)" stroke-width="1" fill="none" marker-end="url(#arr)" opacity="0.7"/>
+              <path d="M205,170 Q212,160 210,148" stroke="var(--teal)" stroke-width="1" fill="none" opacity="0.7"/>
+              <path d="M155,175 Q148,185 150,198" stroke="var(--teal)" stroke-width="1" fill="none" opacity="0.7"/>
+              <path d="M205,175 Q212,185 210,198" stroke="var(--teal)" stroke-width="1" fill="none" opacity="0.7"/>
+            </svg>
+          </div>
+        </div>
+        <div class="solution__text reveal">
+          <span class="section-label">Our Solution</span>
+          <h2 class="section-title">We solve this with <em>Pentacones</em></h2>
+          <p>We are building a sea defense structure through <strong>biocementation</strong>. By combining sand, <em>Vibrio natriegens</em> embedded in hydrogel, sodium bicarbonate, and calcium chloride, we produce calcium carbonate, which solidifies into durable Pentacone blocks. These bioengineered units offer a sustainable alternative to concrete while protecting Ghana's coastlines from erosion.</p>
+          <div class="process-steps">
+            <div class="process-step">
+              <div class="process-step__icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 14.5v-9l6 4.5-6 4.5z" fill="var(--teal)"/></svg>
+              </div>
+              <div>
+                <strong>Mix</strong>
+                <p>Biocement prepared from binding solution and sand</p>
+              </div>
+            </div>
+            <div class="process-step">
+              <div class="process-step__icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><rect x="4" y="6" width="16" height="14" rx="2" stroke="var(--teal)" stroke-width="2"/><path d="M8 6V4a4 4 0 018 0v2" stroke="var(--teal)" stroke-width="2"/></svg>
+              </div>
+              <div>
+                <strong>Mould</strong>
+                <p>Mixture poured into the Pentacone moulder</p>
+              </div>
+            </div>
+            <div class="process-step">
+              <div class="process-step__icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><polygon points="12,3 21,8.5 21,15.5 12,21 3,15.5 3,8.5" stroke="var(--teal)" stroke-width="2" fill="none"/></svg>
+              </div>
+              <div>
+                <strong>Set</strong>
+                <p>Dries into a hardened, durable Pentacone block</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="deployment reveal">
+    <div class="deployment__image">
+      <img src="https://source.unsplash.com/1400x700/?ocean,coastline,ghana" alt="Coastline deployment" loading="lazy"/>
+      <div class="deployment__overlay"></div>
+    </div>
+    <div class="deployment__content container">
+      <div class="deployment__card reveal">
+        <span class="section-label">Deployment</span>
+        <h2 class="section-title">Beyond the Block</h2>
+        <p>Once hardened, the Pentacones are not just blocks of biocement — they are designed to act as part of a <strong>larger sea defense structure</strong>. When deployed, multiple Pentacones are arranged in clusters along vulnerable sections of the shoreline. Their unique geometry allows them to <strong>interlock and create a stable barrier</strong> against coastal erosion.</p>
+        <div class="deployment__icons">
+          <div class="deploy-icon">
+            <svg width="40" height="40" viewBox="0 0 40 40" fill="none"><polygon points="20,5 35,13.75 35,26.25 20,35 5,26.25 5,13.75" stroke="var(--teal)" stroke-width="2" fill="var(--teal)" fill-opacity="0.1"/></svg>
+            <span>Single Block</span>
+          </div>
+          <div class="deploy-arrow">→</div>
+          <div class="deploy-icon">
+            <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+              <polygon points="14,8 22,12.5 22,19.5 14,24 6,19.5 6,12.5" stroke="var(--teal)" stroke-width="1.5" fill="var(--teal)" fill-opacity="0.15"/>
+              <polygon points="26,8 34,12.5 34,19.5 26,24 18,19.5 18,12.5" stroke="var(--teal)" stroke-width="1.5" fill="var(--teal)" fill-opacity="0.15"/>
+              <polygon points="20,18 28,22.5 28,29.5 20,34 12,29.5 12,22.5" stroke="var(--teal)" stroke-width="1.5" fill="var(--teal)" fill-opacity="0.15"/>
+            </svg>
+            <span>Cluster</span>
+          </div>
+          <div class="deploy-arrow">→</div>
+          <div class="deploy-icon">
+            <svg width="60" height="40" viewBox="0 0 60 40" fill="none">
+              <rect x="2" y="20" width="56" height="4" rx="2" fill="var(--teal)" fill-opacity="0.3"/>
+              <polygon points="8,10 14,13.5 14,18.5 8,22 2,18.5 2,13.5" stroke="var(--teal)" stroke-width="1" fill="var(--teal)" fill-opacity="0.15"/>
+              <polygon points="20,8 26,11.5 26,16.5 20,20 14,16.5 14,11.5" stroke="var(--teal)" stroke-width="1" fill="var(--teal)" fill-opacity="0.15"/>
+              <polygon points="32,10 38,13.5 38,18.5 32,22 26,18.5 26,13.5" stroke="var(--teal)" stroke-width="1" fill="var(--teal)" fill-opacity="0.15"/>
+              <polygon points="44,8 50,11.5 50,16.5 44,20 38,16.5 38,11.5" stroke="var(--teal)" stroke-width="1" fill="var(--teal)" fill-opacity="0.15"/>
+            </svg>
+            <span>Sea Wall</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="properties" id="properties">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">Engineering</span>
+        <h2 class="section-title">Pentacone <em>Properties</em></h2>
+      </div>
+      <div class="properties__grid">
+        <div class="property-card reveal">
+          <div class="property-card__icon">
+            <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+              <circle cx="24" cy="24" r="20" stroke="var(--teal)" stroke-width="2"/>
+              <path d="M16 24c0-4.4 3.6-8 8-8s8 3.6 8 8" stroke="var(--teal)" stroke-width="2" stroke-linecap="round"/>
+              <path d="M24 16v-4M24 36v4M36 24h4M8 24h4" stroke="var(--teal)" stroke-width="2" stroke-linecap="round"/>
+              <circle cx="24" cy="24" r="4" fill="var(--teal)" opacity="0.6"/>
+            </svg>
+          </div>
+          <h3>Self Healing</h3>
+          <p>Based on stakeholder input, we adopted a self-repairing design to withstand cracks caused by continuous tidal forces. Our design was informed by feedback received from communities living along Ghana's coastal lines.</p>
+          <div class="property-card__tag">Stakeholder-Informed Design</div>
+        </div>
+        <div class="property-card property-card--accent reveal">
+          <div class="property-card__icon">
+            <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+              <path d="M24 4L44 16v16L24 44 4 32V16L24 4z" stroke="var(--teal)" stroke-width="2"/>
+              <circle cx="24" cy="24" r="6" fill="var(--teal)" opacity="0.4"/>
+              <path d="M24 14v4M24 30v4M14 24h4M30 24h4" stroke="var(--teal)" stroke-width="2" stroke-linecap="round"/>
+              <circle cx="18" cy="18" r="2" fill="var(--earth)" opacity="0.8"/>
+              <circle cx="30" cy="18" r="2" fill="var(--earth-light)" opacity="0.8"/>
+              <circle cx="18" cy="30" r="2" fill="var(--teal)" opacity="0.8"/>
+              <circle cx="30" cy="30" r="2" fill="var(--earth)" opacity="0.8"/>
+            </svg>
+          </div>
+          <h3>Bio-Sensor</h3>
+          <p>The Pentacone is designed to be bio-sensitive, changing colour based on the presence of metal ions in seawater.</p>
+          <div class="biosensor-ions">
+            <span class="ion ion--arsenic">As</span>
+            <span class="ion ion--cadmium">Cd</span>
+            <span class="ion ion--mercury">Hg</span>
+            <span class="ion ion--high-ph">H⁺</span>
+            <span class="ion ion--low-ph">OH⁻</span>
+          </div>
+          <div class="property-card__tag">Real-Time Monitoring</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="commercial" id="commercial">
+    <div class="commercial__bg"></div>
+    <div class="container">
+      <div class="commercial__layout">
+        <div class="commercial__text reveal">
+          <span class="section-label">Commercial Vision</span>
+          <h2 class="section-title">Our project goes <em>beyond sea defence</em></h2>
+          <h3 class="commercial__sub">Producing Commercial Bio-Cement</h3>
+          <p>Beyond shoreline protection, we are exploring biocement for commercial use to produce <strong>sustainable, low-carbon cement for construction</strong>, reducing environmental impact. Our vision is to supply or license this biocement preparation methodology to manufacturing companies, extending its impact to mainstream building.</p>
+          <div class="commercial__pillars">
+            <div class="pillar">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><path d="M16 2L30 10v12L16 30 2 22V10L16 2z" stroke="var(--teal)" stroke-width="1.5" fill="none"/><path d="M16 8v16M8 12l8 4 8-4" stroke="var(--teal)" stroke-width="1.5" stroke-linecap="round"/></svg>
+              <div><strong>Sustainable</strong><p>Low-carbon alternative to conventional cement</p></div>
+            </div>
+            <div class="pillar">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><circle cx="16" cy="16" r="12" stroke="var(--teal)" stroke-width="1.5"/><path d="M10 16l4 4 8-8" stroke="var(--teal)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <div><strong>Scalable</strong><p>Licensable methodology for industry adoption</p></div>
+            </div>
+            <div class="pillar">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><rect x="4" y="4" width="10" height="10" rx="2" stroke="var(--teal)" stroke-width="1.5"/><rect x="18" y="4" width="10" height="10" rx="2" stroke="var(--teal)" stroke-width="1.5"/><rect x="4" y="18" width="10" height="10" rx="2" stroke="var(--teal)" stroke-width="1.5"/><rect x="18" y="18" width="10" height="10" rx="2" stroke="var(--teal)" stroke-width="1.5"/></svg>
+              <div><strong>Impactful</strong><p>From Ghana's coasts to global construction</p></div>
+            </div>
+          </div>
+        </div>
+        <div class="commercial__visual reveal">
+          <img src="https://source.unsplash.com/600x700/?laboratory,biotechnology" alt="Biocement laboratory" loading="lazy"/>
+          <div class="commercial__badge">
+            <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M14 2L26 9v10L14 26 2 19V9L14 2z" fill="var(--teal)" opacity="0.2" stroke="var(--teal)" stroke-width="1.5"/><path d="M14 2L26 9v10L14 26 2 19V9L14 2z" fill="none" stroke="var(--teal)" stroke-width="1.5"/></svg>
+            <span>Bio-Cement</span>
+            <small>Commercial Grade</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer__wave">
+      <svg viewBox="0 0 1440 80" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+        <path d="M0,40 Q180,0 360,40 T720,40 T1080,40 T1440,40 V80 H0 Z" fill="var(--navy-deep)"/>
+      </svg>
+    </div>
+    <div class="footer__body">
+      <div class="container">
+        <div class="footer__grid">
+          <div class="footer__brand">
+            <svg width="40" height="40" viewBox="0 0 40 40" fill="none"><polygon points="20,3 37,12.5 37,27.5 20,37 3,27.5 3,12.5" fill="none" stroke="var(--teal)" stroke-width="2"/><polygon points="20,10 30,16 30,24 20,30 10,24 10,16" fill="var(--teal)" opacity="0.2"/><circle cx="20" cy="20" r="4" fill="var(--teal)"/></svg>
+            <h4>The Living Pentacones</h4>
+            <p>AshesiGhana · iGEM 2025</p>
+          </div>
+          <div class="footer__links">
+            <h5>Project</h5>
+            <ul>
+              <li><a href="#">Description</a></li>
+              <li><a href="#">Engineering Cycle</a></li>
+              <li><a href="#">Contribution</a></li>
+            </ul>
+          </div>
+          <div class="footer__links">
+            <h5>Lab</h5>
+            <ul>
+              <li><a href="#">Wet Lab</a></li>
+              <li><a href="#">Dry Lab</a></li>
+              <li><a href="#">Parts</a></li>
+            </ul>
+          </div>
+          <div class="footer__links">
+            <h5>Team</h5>
+            <ul>
+              <li><a href="#">Members</a></li>
+              <li><a href="#">Attributions</a></li>
+              <li><a href="#">Gallery</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer__bottom">
+          <p>© 2025 — Content on this site is licensed under a <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">Creative Commons Attribution 4.0 International</a> license.</p>
+          <p>The repository used to create this website is available at <a href="https://gitlab.igem.org/2025/ashesighana" target="_blank" rel="noopener">gitlab.igem.org/2025/ashesighana</a>.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
